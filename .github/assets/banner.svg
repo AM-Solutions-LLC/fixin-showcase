@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="fixin. Repair diagnosis from a photo, for cars, boats and homes.">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05060d"/><stop offset="1" stop-color="#000"/></linearGradient>
+ <radialGradient id="glow" cx="0.82" cy="0.35" r="0.65"><stop offset="0" stop-color="#3747DF" stop-opacity="0.5"/><stop offset="0.5" stop-color="#1C298D" stop-opacity="0.16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8B95F2"/><stop offset="1" stop-color="#3747DF"/></linearGradient>
+ <linearGradient id="track" x1="0" x2="1"><stop offset="0" stop-color="#E5245B"/><stop offset=".33" stop-color="#2E6BE6"/><stop offset=".66" stop-color="#1FB57A"/><stop offset="1" stop-color="#9B6BE0"/></linearGradient>
+ <radialGradient id="aglow"><stop offset="0" stop-color="#9B6BE0" stop-opacity=".55"/><stop offset="1" stop-color="#9B6BE0" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+ <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+ <style>
+  .fade{opacity:0;animation:in .9s ease-out forwards}
+  .d1{animation-delay:.1s} .d2{animation-delay:.35s} .d3{animation-delay:.6s} .d4{animation-delay:.85s} .d5{animation-delay:1.1s}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .pulse{animation:p 2.4s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.35}}
+  .sweep{animation:sw 3s ease-in-out infinite alternate} @keyframes sw{from{transform:translateY(0)}to{transform:translateY(110px)}}
+  .needle{animation:nd 3.2s ease-in-out infinite alternate} @keyframes nd{from{transform:rotate(-70deg)}to{transform:rotate(10deg)}}
+  @media (prefers-reduced-motion: reduce){.fade{animation:none;opacity:1} .pulse,.sweep,.needle{animation:none}}
+ </style>
+</defs>
+<g clip-path="url(#r)">
+ <rect width="1200" height="300" fill="url(#bg)"/>
+ <rect width="1200" height="300" fill="url(#grid)"/>
+ <rect width="1200" height="300" fill="url(#glow)"/>
+ <rect x="64" y="64" width="6" height="172" rx="3" fill="url(#bar)"/>
+ <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <text class="fade d1" x="96" y="92" fill="#8B95F2" font-size="17" font-weight="700" letter-spacing="3">AM SOLUTIONS · FIXIN SHOWCASE</text>
+  <text class="fade d2" x="93" y="154" fill="#FFFFFF" font-size="54" font-weight="700" letter-spacing="-1.2">fixin</text>
+  <text class="fade d3" x="96" y="196" fill="#EDEBF5" font-size="21">Repair diagnosis from a photo, for cars, boats and homes.</text>
+  <text class="fade d4" x="96" y="232" fill="#9B95AD" font-size="18">iPhone · iPad · Android · Windows · Web · on-device ML</text>
+ </g>
+ <g class="fade d3">
+  <g fill="none" stroke="#8B95F2" stroke-width="3" stroke-linecap="round">
+   <path d="M842 58V36h22"/><path d="M1112 36h22v22"/><path d="M1134 170v22h-22"/><path d="M864 192h-22v-22"/>
+  </g>
+  <g fill="none" stroke="#EDEBF5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+   <g transform="translate(898 104)"><path d="M-29 8V-2a5 5 0 0 1 5-5h5l7-10a5 5 0 0 1 4-2h16a5 5 0 0 1 4 2l7 10h5a5 5 0 0 1 5 5V8z"/><circle cx="-15" cy="9" r="6.5" fill="#05060d"/><circle cx="15" cy="9" r="6.5" fill="#05060d"/></g>
+   <g transform="translate(988 104)" stroke="#FFFFFF"><path d="M-24 -1L0 -22L24 -1"/><path d="M-17 -7V18H17V-7"/><path d="M-5 18V6H5V18"/></g>
+   <g transform="translate(1078 104)"><path d="M-27 6H27L19 16H-19z"/><path d="M0 6V-25"/><path d="M3 -22L20 0H3z"/><path d="M-3 -17L-16 0H-3z"/></g>
+  </g>
+  <rect x="946" y="62" width="84" height="106" rx="10" fill="#3E48DA" fill-opacity=".14" stroke="#8B95F2" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#9B95AD" text-anchor="middle"><text x="899" y="156">CAR</text><text x="989" y="156">HOME</text><text x="1079" y="156">BOAT</text></g>
+ </g>
+ <g class="fade d5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="884" y="214" width="208" height="38" rx="19" fill="#3E48DA" fill-opacity="0.16" stroke="#3E48DA" stroke-opacity="0.7"/>
+  <circle class="pulse" cx="906" cy="233" r="5" fill="#2ea043"/>
+  <text x="921" y="239" fill="#EDEBF5" font-size="16" font-weight="700">Live on 4 platforms</text>
+ </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+</svg>

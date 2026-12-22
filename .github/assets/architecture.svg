@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="460" viewBox="0 0 888 460" role="img" aria-label="Architecture diagram. On your device: a photo or description goes to the diagnosis engine, which runs on the device on iPhone, iPad, Android and Windows, and on fixin's server for fixin Web. The result gives a match strength, safety warnings and a repair guide. fixin's services: engine updates deliver new engines through a signed catalog, and the fixin API handles accounts, plans, backups and fixbot. Behind the scenes, the admin tools publish engines and manage plans and messages.">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="460" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="459" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW FIXIN FITS TOGETHER</text>
+ <rect x="660.7" y="62" width="213.3" height="358" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="670.7" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">BEHIND THE SCENES</text>
+ <rect x="337.3" y="62" width="213.3" height="358" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="347.3" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">FIXIN'S SERVICES</text>
+ <rect x="14.0" y="62" width="213.3" height="358" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">ON YOUR DEVICE</text>
+ <rect x="24.0" y="98.0" width="193.3" height="88" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Photo or description</text>
+ <text x="38.0" y="142.0" fill="#4A4F6A" font-size="12.5">the camera, a saved</text>
+ <text x="38.0" y="158.0" fill="#4A4F6A" font-size="12.5">photo, or words</text>
+ <rect x="24.0" y="208.0" width="193.3" height="88" rx="12" fill="#3E48DA"/>
+ <text x="38.0" y="232.0" fill="#FFFFFF" font-size="15" font-weight="700">Diagnosis engine</text>
+ <text x="38.0" y="252.0" fill="#DCE0FF" font-size="12.5">on the device; on</text>
+ <text x="38.0" y="268.0" fill="#DCE0FF" font-size="12.5">fixin's server for the</text>
+ <text x="38.0" y="284.0" fill="#DCE0FF" font-size="12.5">web</text>
+ <rect x="24.0" y="318.0" width="193.3" height="88" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="342.0" fill="#1C298D" font-size="15" font-weight="700">Result and next steps</text>
+ <text x="38.0" y="362.0" fill="#4A4F6A" font-size="12.5">match strength, safety</text>
+ <text x="38.0" y="378.0" fill="#4A4F6A" font-size="12.5">warnings, repair guide</text>
+ <rect x="347.3" y="208.0" width="193.3" height="88" rx="12" fill="#F4F5FB"/>
+ <text x="361.3" y="232.0" fill="#1C298D" font-size="15" font-weight="700">Engine updates</text>
+ <text x="361.3" y="252.0" fill="#4A4F6A" font-size="12.5">new engines between app</text>
+ <text x="361.3" y="268.0" fill="#4A4F6A" font-size="12.5">releases</text>
+ <rect x="347.3" y="318.0" width="193.3" height="88" rx="12" fill="#F4F5FB"/>
+ <text x="361.3" y="342.0" fill="#1C298D" font-size="15" font-weight="700">fixin API</text>
+ <text x="361.3" y="362.0" fill="#4A4F6A" font-size="12.5">accounts, plans,</text>
+ <text x="361.3" y="378.0" fill="#4A4F6A" font-size="12.5">backups, fixbot</text>
+ <rect x="670.7" y="208.0" width="193.3" height="88" rx="12" fill="#F4F5FB"/>
+ <text x="684.7" y="232.0" fill="#1C298D" font-size="15" font-weight="700">Admin tools</text>
+ <text x="684.7" y="252.0" fill="#4A4F6A" font-size="12.5">publish engines, manage</text>
+ <text x="684.7" y="268.0" fill="#4A4F6A" font-size="12.5">plans</text>
+ <path class="flow" d="M120.7 188.0V204.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M115.7 199.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M120.7 298.0V314.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M115.7 309.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M345.3 252.0H221.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M226.3 247.0l-5 5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M219.3 362.0H343.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M338.3 357.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M668.7 252.0H544.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M549.7 247.0l-5 5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M668.7 252.0H627.3V362.0H544.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M549.7 357.0l-5 5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="241.8" y="227.0" width="83.1" height="20" rx="10" fill="#0B0E1F" stroke="#3E48DA"/><text x="283.3" y="241.0" text-anchor="middle" fill="#B9C0FF" font-size="11" font-weight="700">new engines</text><rect x="224.5" y="337.0" width="113.6" height="20" rx="10" fill="#0B0E1F" stroke="#3E48DA"/><text x="281.3" y="351.0" text-anchor="middle" fill="#B9C0FF" font-size="11" font-weight="700">sign-in &amp; backup</text><rect x="577.3" y="227.0" width="58.7" height="20" rx="10" fill="#0B0E1F" stroke="#3E48DA"/><text x="606.7" y="241.0" text-anchor="middle" fill="#B9C0FF" font-size="11" font-weight="700">publish</text>
+ <text x="24" y="442" fill="#6E6987" font-size="12">Diagnosis on the phone or computer needs no connection.</text>
+</g>
+</svg>

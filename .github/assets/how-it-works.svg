@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="240" viewBox="0 0 888 240" role="img" aria-label="How fixin works. Step 1, snap: point it at the problem, or describe it in a few words. Step 2, see: what it is looking at, how sure it is, and how serious it is. Step 3, fix: a step-by-step repair guide you work through as a checklist.">
+<defs>
+ <style>
+  .fade{opacity:0;animation:in .8s ease-out forwards}
+  .d1{animation-delay:.1s} .d2{animation-delay:.45s} .d3{animation-delay:.8s}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  .flow{stroke-dasharray:3 6;animation:fl 1.2s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+  @media (prefers-reduced-motion: reduce){.fade{animation:none;opacity:1} .flow{animation:none}}
+ </style>
+</defs>
+<rect width="888" height="240" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="239" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="44" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">FROM PHOTO TO FIX IN UNDER A MINUTE</text>
+
+ <!-- connectors -->
+ <g fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round">
+  <path class="flow" d="M284 148H310"/><path d="M305 143l5 5-5 5"/>
+  <path class="flow" d="M576 148H602"/><path d="M597 143l5 5-5 5"/>
+ </g>
+
+ <!-- step 1 -->
+ <g class="fade d1">
+  <rect x="24" y="68" width="256" height="148" rx="16" fill="#F4F5FB"/>
+  <rect x="44" y="88" width="40" height="40" rx="10" fill="#3E48DA"/>
+  <g transform="translate(64 108)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+   <rect x="-11" y="-6" width="22" height="15" rx="3"/><path d="M-5 -6l2-4h6l2 4"/><circle cx="0" cy="1.5" r="4.2"/>
+  </g>
+  <text x="96" y="113" fill="#3E48DA" font-size="12" font-weight="700" letter-spacing="1.5">STEP 1 · SNAP</text>
+  <text x="44" y="160" fill="#1C298D" font-size="18" font-weight="700">Point it at the problem</text>
+  <text x="44" y="183" fill="#4A4F6A" font-size="14">Take a photo, or describe it</text>
+  <text x="44" y="201" fill="#4A4F6A" font-size="14">in a few words.</text>
+ </g>
+
+ <!-- step 2 -->
+ <g class="fade d2">
+  <rect x="316" y="68" width="256" height="148" rx="16" fill="#F4F5FB"/>
+  <rect x="336" y="88" width="40" height="40" rx="10" fill="#3E48DA"/>
+  <g transform="translate(356 108)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round">
+   <circle cx="-2" cy="-2" r="7.5"/><path d="M3.5 3.5L10 10"/><path d="M-5.5 -2h7M-2 -5.5v7" stroke-width="1.8"/>
+  </g>
+  <text x="388" y="113" fill="#3E48DA" font-size="12" font-weight="700" letter-spacing="1.5">STEP 2 · SEE</text>
+  <text x="336" y="160" fill="#1C298D" font-size="18" font-weight="700">Know what you're facing</text>
+  <text x="336" y="183" fill="#4A4F6A" font-size="14">What it's looking at, how sure</text>
+  <text x="336" y="201" fill="#4A4F6A" font-size="14">it is, and how serious it is.</text>
+ </g>
+
+ <!-- step 3 -->
+ <g class="fade d3">
+  <rect x="608" y="68" width="256" height="148" rx="16" fill="#F4F5FB"/>
+  <rect x="628" y="88" width="40" height="40" rx="10" fill="#3E48DA"/>
+  <g transform="translate(648 108)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-10 -8l2.5 2.5 4-4.5"/><path d="M1 -6H10"/>
+   <path d="M-10 0l2.5 2.5 4-4.5"/><path d="M1 2H10"/>
+   <rect x="-9.5" y="6.5" width="5" height="5" rx="1"/><path d="M1 9H10"/>
+  </g>
+  <text x="680" y="113" fill="#3E48DA" font-size="12" font-weight="700" letter-spacing="1.5">STEP 3 · FIX</text>
+  <text x="628" y="160" fill="#1C298D" font-size="18" font-weight="700">Fix it step by step</text>
+  <text x="628" y="183" fill="#4A4F6A" font-size="14">A repair guide you work</text>
+  <text x="628" y="201" fill="#4A4F6A" font-size="14">through as a checklist.</text>
+ </g>
+</g>
+</svg>
